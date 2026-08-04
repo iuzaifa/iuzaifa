@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abu Huzaifa</h1>
-<h3 align="center">Java Full Stack Developer | Spring Boot • React.js • TypeScript</h3>
+<h3 align="center">Java Full Stack Developer | Spring Boot • React.js •  </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=iuzaifa&label=Profile%20Views&color=blueviolet&style=flat-square" />
