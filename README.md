@@ -59,16 +59,6 @@ Lightweight module for generating and managing QR codes, integrated into the Cam
 
 ---
 
-###  GitHub Stats
-
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iuzaifa&theme=github-dark&hide_border=true" width="100%"/>
-</p>
-
-
----
-
 ### 📫 Get in Touch
 
 - 📧 Email: [abuhuzaifaw7@gmail.com](mailto:abuhuzaifaw7@gmail.com)
